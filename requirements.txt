@@ -1,0 +1,9 @@
+streamlit
+google-generativeai
+pandas
+yfinance
+pdfplumber
+openpyxl
+python-dotenv
+plotly
+requests
